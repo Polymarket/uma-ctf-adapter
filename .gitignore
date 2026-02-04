@@ -15,3 +15,25 @@ coverage*
 .vscode
 dist
 out
+
+# General
+.DS_Store
+Thumbs.db
+
+# Node modules (if using JS tooling)
+node_modules/
+
+# Environment files
+.env
+.env.local
+.env.example
+
+# Foundry artifacts
+out/
+cache/
+broadcast/
+forge-std/
+
+# Solidity coverage
+coverage.json
+coverage/
